@@ -3,7 +3,7 @@
 // app.js
 // ==========================
 
-const PLAYLIST_URL = "https://pastebin.com/raw/Fp34cLiT";
+const PLAYLIST_URL = "https://iptv-org.github.io/iptv/languages/ind.m3u";
 
 const status = document.getElementById("status");
 
